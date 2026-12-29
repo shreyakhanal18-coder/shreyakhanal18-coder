@@ -1,55 +1,151 @@
 
-<h1 align="center">Shreya Khanal</h1>
+<h1 align="center">Hi, I'm Shreya Khanal 👋</h1>
 
-<h3 align="center">IT Infrastructure | Cybersecurity | Networking</h3>
+<h3 align="center">IT Infrastructure | Networking | Cybersecurity</h3>
+
+<p align="center">
+  Aspiring IT Support & Systems Administrator with a background in
+  Networking and Cybersecurity. I enjoy building practical home labs,
+  exploring enterprise technologies, and developing hands-on IT skills.
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shreya-khanal-9948ab26b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin" />
-  </a>
-  <a href="https://github.com/shreyakhanal">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=flat-square&logo=github" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
 </p>
 
 ---
 
-### About Me
+## 🖥️ Featured IT Projects & Home Labs
 
-I'm an ICT professional with a Bachelor's degree in Networking (Cyber Security), currently pursuing a Master of Research in ICT at Melbourne Institute of Technology.
-
-I'm interested in IT infrastructure, network administration, cybersecurity and cloud technologies. I enjoy building practical labs and developing hands-on technical skills.
-
----
-
-### Featured Projects
+A collection of practical projects demonstrating my experience with
+IT infrastructure, networking, cloud platforms, identity management,
+and endpoint administration.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🖥️ Active Directory Home Lab</h3>
+### 🏢 Active Directory Home Lab
 
-Windows Server administration and enterprise identity management.
+**Status:** Completed
 
-**Technologies:** Windows Server, AD DS, DNS, GPO, Azure.
+A simulated business environment built using Windows Server and
+Windows 11.
 
-<a href="./projects/active-directory-home-lab/">
-View Project →
-</a>
+**Technologies:**
+- Windows Server 2022
+- Active Directory Domain Services
+- DNS
+- Group Policy
+- NTFS & SMB Permissions
+- Security Groups
+
+[📂 View Project](./projects/active-directory-home-lab/)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🌐 Cisco Network Configuration</h3>
+### 🌐 Cisco Network Configuration
 
-Network design, configuration and connectivity using Cisco networking technologies.
+**Status:** Completed
 
-**Technologies:** Cisco Packet Tracer, Routing, Switching, TCP/IP.
+Hands-on networking project focused on configuring and managing
+network devices using Cisco technologies.
 
-<a href="./projects/cisco-network-configuration/">
-View Project →
-</a>
+**Technologies:**
+- Cisco Packet Tracer
+- Routers & Switches
+- Network Configuration
+- TCP/IP
+- Network Troubleshooting
+
+[📂 View Project](./projects/cisco-network-configuration/)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Azure Cloud Infrastructure Lab
+
+**Status:** In Progress
+
+Building and managing cloud infrastructure using Microsoft Azure.
+
+**Technologies:**
+- Microsoft Azure
+- Virtual Machines
+- Virtual Networks
+- Network Security Groups
+- Azure Bastion
+- Cloud Infrastructure
+
+[📂 View Project](./projects/azure-cloud-infrastructure/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Microsoft Entra ID Lab
+
+**Status:** In Progress
+
+Exploring cloud identity and access management in a Microsoft
+enterprise environment.
+
+**Technologies:**
+- Microsoft Entra ID
+- User & Group Management
+- Identity Management
+- Multi-Factor Authentication
+- Conditional Access
+
+[📂 View Project](./projects/entra-id-identity-management/)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Microsoft Intune Device Management
+
+**Status:** In Progress
+
+Learning endpoint management through device enrolment,
+configuration, security policies, and application deployment.
+
+**Technologies:**
+- Microsoft Intune
+- Windows 11
+- Microsoft Entra Join
+- Device Enrolment
+- Configuration Profiles
+- Application Deployment
+
+[📂 View Project](./projects/microsoft-intune-device-management/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📧 Microsoft 365 Administration
+
+**Status:** In Progress
+
+Exploring Microsoft 365 administration and everyday
+enterprise IT administration tasks.
+
+**Technologies:**
+- Microsoft 365 Admin Centre
+- Exchange Online
+- User Management
+- Licence Management
+- Microsoft 365 Services
+- IT Administration
+
+[📂 View Project](./projects/microsoft-365-administration/)
 
 </td>
 </tr>
@@ -57,28 +153,32 @@ View Project →
 
 ---
 
-### Technical Skills
+## 🛠️ Technical Skills
 
-| Category | Skills |
+| Category | Technologies & Skills |
 |---|---|
-| Systems Administration | Windows Server, Active Directory, Group Policy |
+| Operating Systems | Windows 10/11, Windows Server 2022 |
 | Networking | TCP/IP, DNS, DHCP, Cisco Networking |
-| Cloud & Microsoft | Azure, Entra ID, Microsoft 365, Intune |
+| Systems Administration | Active Directory, Group Policy, File & Permission Management |
+| Cloud Platforms | Microsoft Azure, Virtual Machines, Virtual Networks |
+| Identity & Access | Microsoft Entra ID, MFA, Conditional Access |
+| Endpoint Management | Microsoft Intune, Device Enrolment, Application Deployment |
+| Microsoft 365 | Microsoft 365 Admin Centre, Exchange Online |
 | Cybersecurity | IAM, Access Control, Security Fundamentals |
-| Programming | Python, PowerShell |
+| Scripting | Python, PowerShell |
 
 ---
 
-### Education
+## 🎓 Education
 
 **Master of Research (ICT)**  
-Melbourne Institute of Technology
+Melbourne Institute of Technology — Currently Pursuing
 
-**Bachelor of Networking – Major in Cyber Security**  
+**Bachelor of Networking (Major in Cyber Security)**  
 Melbourne Institute of Technology
 
 ---
 
 <p align="center">
-  <i>Building practical skills through hands-on projects and continuous learning.</i>
+  Always learning. Always building. Always improving.
 </p>
